@@ -9,7 +9,7 @@ namespace Shopping.Web.Pages
         public IEnumerable<OrderModel> Orders { get; set; } = default;
         public async Task<IActionResult> OnGetAsync()
         {
-            var CustomerId = new Guid("96db3854-258a-4839-bbc3-7cbfee01ace7");
+            var CustomerId = new Guid("7f3c9a21-6d84-4b17-a5e2-91c6f0d83b44");
             var response = await orderingService.GetOrdersByCustomer(CustomerId);
             Orders = response.Orders;
             return Page();
